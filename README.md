@@ -94,6 +94,7 @@ Participation" depending on the conference.
 * [CFP Time](https://cfptime.org)
 * [KDNuggets](https://www.kdnuggets.com/meetings/), primarily data-focused conferences
 * [Techmeme Events List](https://www.techmeme.com/events)
+* [Eventroam IT Conferences](https://it.eventroam.org/), an interactive map of tech conferences worldwide
 
 #### Mailing lists with tech CFPs
 
