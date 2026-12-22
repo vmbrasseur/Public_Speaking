@@ -202,6 +202,10 @@ Participation" depending on the conference.
 
 * [carbon.now.sh](https://carbon.now.sh/) A tool for generating images of pleasantly sized and highlighted code for slides.
 
+#### Practice
+
+* [Random Topic Picker](https://randomtopicpicker.com/impromptu-topic-generator/) A browser-based random topic generator with 850 curated prompt cards for impromptu speaking drills, conference talk warmups, and Q&A practice.
+
 ### Other
 
 * [How do conference speakers get compensated](https://www.linkedin.com/pulse/20140731092421-4973136-how-do-conference-speakers-get-compensated) by Curtis "Ovid" Poe
