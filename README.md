@@ -204,7 +204,7 @@ Participation" depending on the conference.
 
 #### Practice
 
-* [Random Topic Picker](https://randomtopicpicker.com/impromptu-topic-generator/) A browser-based random topic generator with 850 curated prompt cards for impromptu speaking drills, conference talk warmups, and Q&A practice.
+* [Random Topic Picker](https://randomtopicpicker.com/impromptu-topic-generator/) A browser-based random topic generator with 340 curated English prompts, instant 3-point speech outlines, a free timer, and optional AI voice feedback for impromptu speaking and conference warmups.
 
 ### Other
 
